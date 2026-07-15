@@ -2,7 +2,9 @@
 
 **`CompSci Student (Developer/Researcher/Intern)`**
 
-I'm a Computer Science student and full-stack developer passionate about software development. All my coding projects stem from my academic studies and personal exploration. Currently, I'm focused on completing my degree while honing my skills to excel in the job market. Beyond that, I have a deep interest in algorithms—especially their design and optimization—and I specialize in graph theory research.
+Computer Science student at the Federal University of Ceará (UFC) passionate about building software projects that use AI to solve complex real-world problems.
+
+Analytical and collaborative by nature, I combine strong communication skills with a technical focus on Machine Learning Systems Engineering and NLP. I am driven by the challenge of designing and implementing high-impact, intelligent solutions.
 
 #
 
