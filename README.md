@@ -8,7 +8,7 @@ Analytical and collaborative by nature, I combine strong communication skills wi
 
 #
 
-### 📊 Most-used Languages
+### 📊 Most used Languages
 
 [![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=Xantanio&hide=jupyter%20notebook&layout=donut&theme=dracula)](https://github.com/Xantanio/github-readme-stats)
 
