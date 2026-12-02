@@ -15,7 +15,7 @@ Computer Science student at the Federal University of Ceará (UFC), focused on M
 | Project | What it does | Stack |
 |---|---|---|
 | [OmniOps AI](https://github.com/Xantanio/custserv-agentic-ai) | Customer service and operations system for e-commerce: triages multi-channel complaints, detects defective product batches and runs a read-only investigator agent (MCP tools) to find root causes. 🚧 In progress | LangGraph, LangChain, FastAPI, PostgreSQL, MCP, Ollama |
-| [enem-regression](https://github.com/Xantanio/enem-regression) | ENEM score analysis and prediction from real exam data. Best model: CatBoost Regressor, MAE = 58.30 points | CatBoost, scikit-learn, pandas |
+| [enem-ml-2018](https://github.com/Xantanio/enem-ml-2018) | ENEM score analysis and prediction from real exam data. Best model: CatBoost Regressor, MAE = 58.30 points | CatBoost, scikit-learn, pandas |
 | [culinary-rag](https://github.com/Xantanio/culinary-rag) | RAG chatbot that suggests recipes while teaching cooking techniques. 🚧 In progress | Docker, ChromaDB |
  
 ---
