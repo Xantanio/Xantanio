@@ -1,4 +1,4 @@
-# 🐣 Paulo Jânio
+# Paulo Jânio
  
 **`CS Student @ UFC · Machine Learning & NLP · LLMs and AI Agents`**
  
