@@ -4,13 +4,14 @@
  
 Computer Science student at the Federal University of Ceará (UFC), focused on Machine Learning Systems and Natural Language Processing. I build projects that use LLMs and AI agents to solve real-world problems, from data and modeling to deployment.
  
--  Currently working on: **custserv-agentic-ai**
--  Learning: **[LLM fine-tuning, RAG, agent frameworks]**
--  Open to **Data Science / ML / AI internships**
--  [LinkedIn](https://www.linkedin.com/in/paulo-j%C3%A2nio-163b97308/) · [paulo.janio1291@gmail.com](paulo.janio1291@gmail.com)
+- Currently working on: **custserv-agentic-ai**
+- Learning: **LLM fine-tuning, RAG, agent frameworks**
+- Open to **Data Science / ML / AI internships**
+- [LinkedIn](https://www.linkedin.com/in/paulo-j%C3%A2nio-163b97308/) · [paulo.janio1291@gmail.com](mailto:paulo.janio1291@gmail.com)
+ 
 ---
  
-###  Featured Projects
+### Featured Projects
  
 | Project | What it does | Stack |
 |---|---|---|
@@ -20,7 +21,7 @@ Computer Science student at the Federal University of Ceará (UFC), focused on M
  
 ---
  
-###  Tech Stack
+### Tech Stack
  
 | | |
 |---|---|
@@ -33,5 +34,5 @@ Computer Science student at the Federal University of Ceará (UFC), focused on M
  
 ### 📊 Most Used Languages
  
-[![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=Xantanio&hide=jupyter%20notebook,php,html,css&layout=donut&theme=dracula)](https://github.com/Xantanio/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Xantanio&hide=jupyter%20notebook,php,html,css,batchfile&layout=donut&theme=dracula)](https://github.com/Xantanio?tab=repositories)
  
